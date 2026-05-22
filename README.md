@@ -1,14 +1,14 @@
-# 📊 Análise Estratégica de Vendas E-commerce (SQL + Python)
+# Análise Estratégica de Vendas E-commerce (SQL + Python)
 
 > **Transformando dados operacionais brutos em inteligência de negócios e indicadores de performance.**
 
-## 📌 Visão Geral do Projeto
+## Visão Geral do Projeto
 
 Este projeto consiste na construção de um pipeline analítico ponta a ponta para uma base de dados de e-commerce. O objetivo principal foi simular um ambiente real de negócios, onde dados transacionais precisam ser extraídos, higienizados e transformados em métricas acionáveis (KPIs) para suportar a tomada de decisão das equipes de vendas e marketing.
 
 Para garantir performance e flexibilidade, a arquitetura da análise mesclou **consultas em SQL** (via banco de dados em memória) para agregações de alto volume, com a biblioteca **Pandas** para manipulação avançada e tratamento de inconsistências geográficas.
 
-## 🏗️ Arquitetura e Tecnologias
+## Arquitetura e Tecnologias
 
 A solução foi estruturada para ser rápida, reprodutível e independente de servidores externos:
 
@@ -18,7 +18,7 @@ A solução foi estruturada para ser rápida, reprodutível e independente de se
 * **Visualização de Dados:** Matplotlib
 * **Ambiente de Desenvolvimento:** Jupyter Notebook / VS Code
 
-## 📁 Estrutura do Repositório
+## Estrutura do Repositório
 
 ```
 ├── analise_ecommerce_sql_py.ipynb   # Notebook contendo o pipeline de dados (ETL, EDA e Visualização)
@@ -27,23 +27,6 @@ A solução foi estruturada para ser rápida, reprodutível e independente de se
 ├── faturamento_por_categoria.png    # Exportação em alta resolução do gráfico principal
 └── README.md                        # Documentação do projeto
 ```
-
-## 🚀 Como Executar o Projeto Localmente
-
-1. Clone este repositório:
-   ```bash
-   git clone [https://github.com/nathangomesm/analise-vendas-ecommerce.git](https://github.com/nathangomesm/analise-vendas-ecommerce.git)
-
-1. Clone este repositório:
-   ```bash
-    python -m venv .venv
-    source .venv/bin/activate  # No Windows use: .venv\Scripts\activate
-   
-   
-   # Desafio de Dados — SQL + Python
-
-**Contexto:** Empresa de e-commerce com base de vendas.  
-**Objetivo:** Transformar dados brutos em insights de negócio usando SQL e Python.
 
 ---
 
@@ -63,6 +46,17 @@ A solução foi estruturada para ser rápida, reprodutível e independente de se
 | `estado` | Estado da venda |
 
 ---
+
+## Como Executar o Projeto Localmente
+
+1. Clone este repositório:
+   ```bash
+   git clone [https://github.com/nathangomesm/analise-vendas-ecommerce.git](https://github.com/nathangomesm/analise-vendas-ecommerce.git)
+
+2. Crie um ambiente virtual (Opcional, mas recomendado)::
+   ```bash
+    python -m venv .venv
+    source .venv/bin/activate  # No Windows use: .venv\Scripts\activate
 
 ---
 
@@ -151,7 +145,7 @@ O mapeamento do faturamento por categoria foi exportado em alta resolução para
 
 ## Conclusão
 
-| Ponto | Ferramenta | O que aprendemos |
+| Ponto | Ferramenta | Métodos utilizados |
 |---|---|---|
 | Carregar dados | Python / Pandas | `read_csv` com `parse_dates` |
 | Coluna calculada | Python / Pandas | `df['col'] = expressão` |
