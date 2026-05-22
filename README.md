@@ -20,12 +20,13 @@ A solução foi estruturada para ser rápida, reprodutível e independente de se
 
 ## 📁 Estrutura do Repositório
 
-```text
+```
 ├── analise_ecommerce_sql_py.ipynb   # Notebook contendo o pipeline de dados (ETL, EDA e Visualização)
 ├── vendas_desafio.csv               # Base de dados original (Inputs)
 ├── resumo_vendas.csv                # Tabela sumarizada exportada (Outputs)
 ├── faturamento_por_categoria.png    # Exportação em alta resolução do gráfico principal
 └── README.md                        # Documentação do projeto
+```
 
 ## 🚀 Como Executar o Projeto Localmente
 
@@ -62,24 +63,6 @@ A solução foi estruturada para ser rápida, reprodutível e independente de se
 | `estado` | Estado da venda |
 
 ---
-
-## Estrutura do Desafio
-
-```
-analise_ecommerce_sql_py.ipynb/
-│
-├── desafio_sql_python.ipynb    # Notebook principal
-├── vendas_desafio (1).csv      # Base de dados bruta
-├── resumo_vendas.csv           # Exportação gerada pelo código
-└── faturamento_por_categoria.png  # Gráfico gerado pelo código
-```
-
-```text
-├── analise_ecommerce_sql_py.ipynb   # Notebook contendo o pipeline de dados (ETL, EDA e Visualização)
-├── vendas_desafio.csv               # Base de dados original (Inputs)
-├── resumo_vendas.csv                # Tabela sumarizada exportada (Outputs)
-├── faturamento_por_categoria.png    # Exportação em alta resolução do gráfico principal
-└── README.md                        # Documentação do projeto
 
 ---
 
